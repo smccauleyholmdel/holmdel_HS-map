@@ -1,0 +1,22 @@
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+.controls {
+  margin-bottom: 15px;
+}
+.map-container {
+  position: relative;
+  display: inline-block;
+}
+#school-map {
+  width: 100%;
+  max-width: 1000px;
+}
+#route-canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 5;
+}

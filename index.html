@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Holmdel High School Interactive Map</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Holmdel High School Interactive Map</h1>
+  <div class="controls">
+    <label for="start">Start Room:</label>
+    <select id="start"></select>
+
+    <label for="end">End Room:</label>
+    <select id="end"></select>
+
+    <label><input type="checkbox" id="accessible" /> Accessibility Mode</label>
+    <button onclick="findPath()">Find Route</button>
+  </div>
+  <div class="map-container">
+    <img id="school-map" src="Map_Auto.JPG" alt="School Map" />
+    <canvas id="route-canvas"></canvas>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
